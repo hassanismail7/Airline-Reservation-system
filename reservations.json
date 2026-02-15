@@ -1,0 +1,60 @@
+{
+    "reservations": [
+        {
+            "flightNumber": "MS110",
+            "paymentStatus": "PayPal",
+            "reservationId": "R007",
+            "seat": "86E",
+            "status": "confirmed",
+            "username": "hassan14"
+        },
+        {
+            "flightNumber": "MS101",
+            "paymentStatus": "PayPal",
+            "reservationId": "R005",
+            "seat": "30C",
+            "status": "confirmed",
+            "username": "john_doe"
+        },
+        {
+            "flightNumber": "MS014",
+            "paymentStatus": "PayPal",
+            "reservationId": "R006",
+            "seat": "30F",
+            "status": "checked-in",
+            "username": "john_doe"
+        },
+        {
+            "flightNumber": "MS101",
+            "paymentStatus": "Pending",
+            "reservationId": "R004",
+            "seat": "10D",
+            "status": "Confirmed",
+            "username": "jane_smith"
+        },
+        {
+            "flightNumber": "MS303",
+            "paymentStatus": "Paid",
+            "reservationId": "R003",
+            "seat": "4B",
+            "status": "Confirmed",
+            "username": "jane_smith"
+        },
+        {
+            "flightNumber": "MS202",
+            "paymentStatus": "Refunded",
+            "reservationId": "R002",
+            "seat": "7C",
+            "status": "Cancelled",
+            "username": "john_doe"
+        },
+        {
+            "flightNumber": "MS101",
+            "paymentStatus": "Paid",
+            "reservationId": "R001",
+            "seat": "12A",
+            "status": "Confirmed",
+            "username": "john_doe"
+        }
+    ]
+}

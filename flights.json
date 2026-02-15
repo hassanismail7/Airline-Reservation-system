@@ -1,0 +1,203 @@
+{
+    "flights": [
+        {
+            "aircraftId": "A1",
+            "arrivalTime": "2025-11-07T22:30",
+            "crewAssignments": [
+                {
+                    "crewId": "C009",
+                    "role": "Pilot"
+                },
+                {
+                    "crewId": "C007",
+                    "role": "Co-Pilot"
+                },
+                {
+                    "crewId": "C006",
+                    "role": "Flight Attendant"
+                },
+                {
+                    "crewId": "C008",
+                    "role": "Flight Attendant"
+                },
+                {
+                    "crewId": "C004",
+                    "role": "Flight Attendant"
+                }
+            ],
+            "departureTime": "2025-11-07T20:30",
+            "destination": "New Jersy",
+            "flightHours": 0,
+            "flightNumber": "MS109",
+            "origin": "Cairo",
+            "status": "Scheduled",
+            "ticketPrice": 1000.0
+        },
+        {
+            "aircraftId": "A1",
+            "arrivalTime": "2025-11-07T22:30",
+            "crewAssignments": [
+                {
+                    "crewId": "C005",
+                    "role": "Pilot"
+                }
+            ],
+            "departureTime": "2025-11-07T20:30",
+            "destination": "Miami",
+            "flightHours": 0,
+            "flightNumber": "MS12",
+            "origin": "New York",
+            "status": "Scheduled",
+            "ticketPrice": 600.0
+        },
+        {
+            "aircraftId": "A3",
+            "arrivalTime": "2025-10-10T21:00",
+            "crewAssignments": [
+                {
+                    "crewId": "C001",
+                    "role": "Pilot"
+                },
+                {
+                    "crewId": "C002",
+                    "role": "Co-Pilot"
+                },
+                {
+                    "crewId": "C004",
+                    "role": "Flight Attendant"
+                },
+                {
+                    "crewId": "C006",
+                    "role": "Flight Attendant"
+                }
+            ],
+            "departureTime": "2025-10-10T09:00",
+            "destination": "Tokyo",
+            "flightHours": 12,
+            "flightNumber": "MS303",
+            "origin": "Dubai",
+            "status": "Completed",
+            "ticketPrice": 3200.0
+        },
+        {
+            "aircraftId": "A2",
+            "arrivalTime": "2025-10-06T06:00",
+            "crewAssignments": [
+                {
+                    "crewId": "C005",
+                    "role": "Pilot"
+                },
+                {
+                    "crewId": "C002",
+                    "role": "Co-Pilot"
+                },
+                {
+                    "crewId": "C003",
+                    "role": "Flight Attendant"
+                },
+                {
+                    "crewId": "C006",
+                    "role": "Flight Attendant"
+                }
+            ],
+            "departureTime": "2025-10-05T18:00",
+            "destination": "Paris",
+            "flightHours": 7,
+            "flightNumber": "MS202",
+            "origin": "New York",
+            "status": "Delayed",
+            "ticketPrice": 2300.0
+        },
+        {
+            "aircraftId": "A3",
+            "arrivalTime": "2020-11-07T22:30",
+            "crewAssignments": [
+                {
+                    "crewId": "C001",
+                    "role": "Pilot"
+                },
+                {
+                    "crewId": "C010",
+                    "role": "Flight Attendant"
+                },
+                {
+                    "crewId": "C002",
+                    "role": "Co-Pilot"
+                },
+                {
+                    "crewId": "C003",
+                    "role": "Flight Attendant"
+                }
+            ],
+            "departureTime": "2025-11-07T20:30",
+            "destination": "New Jersy",
+            "flightHours": 0,
+            "flightNumber": "MS110",
+            "origin": "New York",
+            "status": "Scheduled",
+            "ticketPrice": 600.0
+        },
+        {
+            "aircraftId": "A1",
+            "arrivalTime": "2025-11-09T22:30",
+            "crewAssignments": [
+                {
+                    "crewId": "C011",
+                    "role": "Co-Pilot"
+                },
+                {
+                    "crewId": "C016",
+                    "role": "Flight Attendant"
+                },
+                {
+                    "crewId": "C013",
+                    "role": "Pilot"
+                },
+                {
+                    "crewId": "C025",
+                    "role": "Flight Attendant"
+                },
+                {
+                    "crewId": "C023",
+                    "role": "Flight Attendant"
+                }
+            ],
+            "departureTime": "2025-11-09T20:30",
+            "destination": "Roma",
+            "flightHours": 0,
+            "flightNumber": "MS014",
+            "origin": "Cairo",
+            "status": "Scheduled",
+            "ticketPrice": 550.0
+        },
+        {
+            "aircraftId": "A1",
+            "arrivalTime": "2025-10-01T12:00",
+            "crewAssignments": [
+                {
+                    "crewId": "C001",
+                    "role": "Pilot"
+                },
+                {
+                    "crewId": "C002",
+                    "role": "Co-Pilot"
+                },
+                {
+                    "crewId": "C003",
+                    "role": "Flight Attendant"
+                },
+                {
+                    "crewId": "C004",
+                    "role": "Flight Attendant"
+                }
+            ],
+            "departureTime": "2025-10-01T08:00",
+            "destination": "London",
+            "flightHours": 4,
+            "flightNumber": "MS101",
+            "origin": "Cairo",
+            "status": "Scheduled",
+            "ticketPrice": 1800.0
+        }
+    ]
+}

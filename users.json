@@ -1,0 +1,58 @@
+[
+    {
+        "email": "admin1@mail.com",
+        "password": "admin123",
+        "phone": "01011111111",
+        "role": "Administrator",
+        "username": "admin1"
+    },
+    {
+        "email": "agent1@mail.com",
+        "password": "agent456",
+        "phone": "01022222222",
+        "role": "BookingAgent",
+        "username": "agent1"
+    },
+    {
+        "email": "john_doe@mail.com",
+        "password": "pass789",
+        "phone": "01033333333",
+        "reservations": [
+            "R001",
+            "R002",
+            "R005",
+            "R006"
+        ],
+        "role": "Passenger",
+        "username": "john_doe"
+    },
+    {
+        "email": "jane_smith@mail.com",
+        "password": "mypassword",
+        "phone": "01044444444",
+        "reservations": [
+            "R003",
+            "R004"
+        ],
+        "role": "Passenger",
+        "username": "jane_smith"
+    },
+    {
+        "email": "hassan.akaka@asda.com",
+        "password": "hassan123",
+        "phone": "0109999999999",
+        "reservations": [],
+        "role": "Passenger",
+        "username": "Hassan7"
+    },
+    {
+        "email": "hassqqqqq@mail.csc",
+        "password": "hassan1234",
+        "phone": "0101010101",
+        "reservations": [
+            "R007"
+        ],
+        "role": "Passenger",
+        "username": "hassan14"
+    }
+]

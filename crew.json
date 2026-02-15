@@ -1,0 +1,204 @@
+{
+    "crew": [
+        {
+            "available": false,
+            "crewId": "C012",
+            "hoursScheduled": 28,
+            "maxHoursPerWeek": 35,
+            "name": "Fatima Ali",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": false,
+            "crewId": "C002",
+            "hoursScheduled": 30,
+            "maxHoursPerWeek": 40,
+            "name": "Sarah Johnson",
+            "role": "Co-Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C015",
+            "hoursScheduled": 38,
+            "maxHoursPerWeek": 40,
+            "name": "Mohamed Farouk",
+            "role": "Co-Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C011",
+            "hoursScheduled": 22,
+            "maxHoursPerWeek": 40,
+            "name": "Hassan Ibrahim",
+            "role": "Co-Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C001",
+            "hoursScheduled": 25,
+            "maxHoursPerWeek": 40,
+            "name": "John Smith",
+            "role": "Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C016",
+            "hoursScheduled": 25,
+            "maxHoursPerWeek": 35,
+            "name": "Zainab Khan",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": false,
+            "crewId": "C009",
+            "hoursScheduled": 5,
+            "maxHoursPerWeek": 40,
+            "name": "James Anderson",
+            "role": "Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C007",
+            "hoursScheduled": 18,
+            "maxHoursPerWeek": 40,
+            "name": "Ahmed Khalil",
+            "role": "Co-Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C013",
+            "hoursScheduled": 35,
+            "maxHoursPerWeek": 40,
+            "name": "Robert Miller",
+            "role": "Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C006",
+            "hoursScheduled": 20,
+            "maxHoursPerWeek": 35,
+            "name": "Laura Martinez",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": false,
+            "crewId": "C005",
+            "hoursScheduled": 12,
+            "maxHoursPerWeek": 40,
+            "name": "David Wilson",
+            "role": "Pilot"
+        },
+        {
+            "available": true,
+            "crewId": "C019",
+            "hoursScheduled": 27,
+            "maxHoursPerWeek": 40,
+            "name": "George Harris",
+            "role": "Co-Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C025",
+            "hoursScheduled": 10,
+            "maxHoursPerWeek": 35,
+            "name": "Aisha Youssef",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": true,
+            "crewId": "C024",
+            "hoursScheduled": 28,
+            "maxHoursPerWeek": 40,
+            "name": "Benjamin Scott",
+            "role": "Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C023",
+            "hoursScheduled": 5,
+            "maxHoursPerWeek": 35,
+            "name": "Amira Hassan",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": false,
+            "crewId": "C021",
+            "hoursScheduled": 33,
+            "maxHoursPerWeek": 35,
+            "name": "Emma Clark",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": true,
+            "crewId": "C022",
+            "hoursScheduled": 12,
+            "maxHoursPerWeek": 40,
+            "name": "Jack Thompson",
+            "role": "Co-Pilot"
+        },
+        {
+            "available": true,
+            "crewId": "C018",
+            "hoursScheduled": 12,
+            "maxHoursPerWeek": 35,
+            "name": "Lily Adams",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": false,
+            "crewId": "C017",
+            "hoursScheduled": 30,
+            "maxHoursPerWeek": 40,
+            "name": "Daniel White",
+            "role": "Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C010",
+            "hoursScheduled": 0,
+            "maxHoursPerWeek": 35,
+            "name": "Sophia Lee",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": true,
+            "crewId": "C014",
+            "hoursScheduled": 17,
+            "maxHoursPerWeek": 35,
+            "name": "Isabella Garcia",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": false,
+            "crewId": "C003",
+            "hoursScheduled": 15,
+            "maxHoursPerWeek": 35,
+            "name": "Emily Davis",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": false,
+            "crewId": "C020",
+            "hoursScheduled": 40,
+            "maxHoursPerWeek": 40,
+            "name": "Noah Evans",
+            "role": "Pilot"
+        },
+        {
+            "available": false,
+            "crewId": "C004",
+            "hoursScheduled": 10,
+            "maxHoursPerWeek": 35,
+            "name": "Michael Brown",
+            "role": "Flight Attendant"
+        },
+        {
+            "available": false,
+            "crewId": "C008",
+            "hoursScheduled": 8,
+            "maxHoursPerWeek": 35,
+            "name": "Olivia Taylor",
+            "role": "Flight Attendant"
+        }
+    ]
+}
